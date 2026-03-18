@@ -21,7 +21,7 @@ public class Main {
         int longitud = contraseña.length();
 
 
-        //Variables de control para saber si hay numeros o mayusculas
+        //Variables de control para saber si hay numeros o mayusculas, empieza desde false
         boolean tieneNumero = false;
         boolean tieneMayuscula = false;
 
